@@ -1,1 +1,0 @@
-Este manual usuario se realiza con el fin de brindar un soporte a todos los usuarios que trabajan con Bennett Soft 2.0, se brinda una explicación de cada uno de los módulos. 
