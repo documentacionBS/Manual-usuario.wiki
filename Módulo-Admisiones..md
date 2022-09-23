@@ -8,7 +8,7 @@ Cuando la familia realice la solicitud del cupo, se debe revisar la solicitud y 
 
 ----
 
-A continuación se anexa un diagrama de flujo que representa el proceso de admisiones.   
+A continuación se anexa un diagrama de flujo que representa el proceso de admisiones:   
   
 [Diagrama de flujo Admisiones.xlsx](https://github.com/documentacionBS/Manual-usuario/files/9635541/Diagrama.de.flujo.Admisiones.xlsx)  
   
