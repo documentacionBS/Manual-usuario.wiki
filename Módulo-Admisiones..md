@@ -5,8 +5,11 @@ Primero, se debe agregar la familia y diligenciar todo el formulario, posteriorm
 Después, se debe enviar el correo para que la familia califique la entrevista, sí la familia no está interesada se debe cancelar el proceso en el sistema, por el contrario, sí desea continuar con el proceso de admisión se le debe enviar la notificación a la familia para solicitar el cupo y también se le notifica al coordinador.  
   
 Cuando la familia realice la solicitud del cupo, se debe revisar la solicitud y devolver sí está incompleta, por ultimo sí la solicitud está bien diligenciada se envía la admisión a comité, para notificar sí la familia fue admitida o no.  
-  
+
+----
+
 A continuación se anexa un diagrama de flujo que representa el proceso de admisiones.   
   
-
-[Diagrama de flujo Admisiones.xlsx](https://github.com/documentacionBS/Manual-usuario/files/9635541/Diagrama.de.flujo.Admisiones.xlsx)
+[Diagrama de flujo Admisiones.xlsx](https://github.com/documentacionBS/Manual-usuario/files/9635541/Diagrama.de.flujo.Admisiones.xlsx)  
+  
+----  
