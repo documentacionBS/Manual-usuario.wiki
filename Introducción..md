@@ -4,6 +4,6 @@ Desde una vista general de Bennett Soft 2.0 es importante tener en cuenta los m√
   
 A continuaci√≥n se muestra un video que explica el proceso de login en BennettSoft 2.0.  
    
-# Login.  
+## Login.  
 
   
