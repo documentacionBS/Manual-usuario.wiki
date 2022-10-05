@@ -19,5 +19,7 @@ A continuación, se muestra un video que puede servir de guía para este proceso
 [![image](https://user-images.githubusercontent.com/108347770/194104000-82b3ad52-c7a9-4a00-8564-2e10876116a3.png)](https://youtu.be/c7PJjlTXBSQ)  
   
 ----  
+  
+Sí es es necesario se pone a disposición el siguiente documento con el instructivo para el proceso de admisiones.  
 
 
