@@ -23,8 +23,8 @@ A continuación, se muestra un video que puede servir de guía para este proceso
 Sí es es necesario se pone a disposición el siguiente documento con el instructivo para el proceso de admisiones.  
   
 
-[Proceso de admisiones Bennett Soft 2.pdf](https://github.com/documentacionBS/Manual-usuario/files/9718325/Proceso.de.admisiones.Bennett.Soft.2.pdf)  
   
 
+[Proceso de admisiones Bennett Soft 2.pdf](https://github.com/documentacionBS/Manual-usuario/files/9737094/Proceso.de.admisiones.Bennett.Soft.2.pdf)
 
 
